@@ -1,6 +1,6 @@
 cask "worldtivi" do
-  version "1.0.8"
-  sha256 "616daffc2caa83aa4ab2aefa72255beb5a0a89c6c4f5d599152f54625c4c6290"
+  version "1.0.9"
+  sha256 "2f69821b329e979463a549b426b57f8c258489ed6d31c488aeefcdef4a8fa7fd"
 
   url "https://github.com/ptrinh/worldtivi-public/releases/download/v#{version}/WorldTivi-#{version}-mac-universal.dmg"
   name "World Tivi"
