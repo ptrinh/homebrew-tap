@@ -1,6 +1,6 @@
 cask "touchenv" do
-  version "1.9.4"
-  sha256 "6531a179a3a9dd78806ab9dae1792f9a4c88a0575e33abe5641861ade95423a2"
+  version "1.9.5"
+  sha256 "5a0fc8c4c8e49ce978017a4a9dac8b57ffe36ad1eb6167f072f4965d02de3782"
 
   url "https://github.com/ptrinh/touch-env/releases/download/v#{version}/touchenv-#{version}-macos.zip"
   name "touchenv"
